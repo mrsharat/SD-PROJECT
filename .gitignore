@@ -1,0 +1,14 @@
+# Compiled classes
+bin/
+
+# Local IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Optional local overrides
+config/db.local.properties
